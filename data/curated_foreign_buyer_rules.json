@@ -1,0 +1,61 @@
+{
+ "_about": "Manually curated foreign-buyer minimum purchase prices (residential). Verify with a lawyer / state land office before relying on them.",
+ "checked": "2026-12-03",
+ "rules": [
+  {
+   "state": "Kuala Lumpur",
+   "zone": "All of WP Kuala Lumpur",
+   "min_price_rm": 1000000,
+   "types": "Residential units (strata and landed)",
+   "notes": "Federal floor: foreign interests may not acquire property below RM1,000,000 per unit, or low/medium-low cost units, Malay Reserve land, or Bumiputera-allocated units. State Authority consent still required.",
+   "source": "Kementerian Ekonomi, Garis Panduan Perolehan Hartanah (in force 13 Jul 2022), paras 2.3 and 10.1",
+   "url": "https://ekonomi.gov.my/sites/default/files/2025-01/GPPH%2013%20Julai%202022.pdf",
+   "as_of": "2022-07-13"
+  },
+  {
+   "state": "Selangor",
+   "zone": "Zone 1: Petaling, Gombak, Hulu Langat, Sepang, Klang",
+   "districts": [
+    "Petaling",
+    "Gombak",
+    "Hulu Langat",
+    "Sepang",
+    "Klang"
+   ],
+   "min_price_rm": 2000000,
+   "types": "Strata titles only (landed strata in gated schemes included); individually titled landed homes not allowed",
+   "notes": "PTG Selangor circular 1/2014, para 3.2.1(i). Approval by the Selangor Land & Mines Director.",
+   "source": "Pekeliling Pengarah Tanah dan Galian Selangor Bil. 1 Tahun 2014 (in force 1 Sep 2014), still listed on the PTG Selangor page (updated 2 Apr 2026)",
+   "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
+   "as_of": "2014-09-01"
+  },
+  {
+   "state": "Selangor",
+   "zone": "Zone 2: Kuala Selangor, Kuala Langat",
+   "districts": [
+    "Kuala Selangor",
+    "Kuala Langat"
+   ],
+   "min_price_rm": 2000000,
+   "types": "Strata titles only (landed strata included)",
+   "notes": "Same circular.",
+   "source": "PTG Selangor circular 1/2014",
+   "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
+   "as_of": "2014-09-01"
+  },
+  {
+   "state": "Selangor",
+   "zone": "Zone 3: Hulu Selangor, Sabak Bernam",
+   "districts": [
+    "Hulu Selangor",
+    "Sabak Bernam"
+   ],
+   "min_price_rm": 1000000,
+   "types": "Strata titles only (landed strata included)",
+   "notes": "Same circular.",
+   "source": "PTG Selangor circular 1/2014",
+   "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
+   "as_of": "2014-09-01"
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "Petaling": {
+  "q": "Petaling, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Petaling, Selangor, Malaysia",
+    "lat": "3.0833330",
+    "lon": "101.5833330",
+    "type": "administrative",
+    "addresstype": "district"
+   },
+   {
+    "display_name": "Petaling Jaya, Petaling, Selangor, Malaysia",
+    "lat": "3.0988792",
+    "lon": "101.6454202",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Klang": {
+  "q": "Klang, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Bandaraya Klang, Klang, Selangor, Malaysia",
+    "lat": "3.0448394",
+    "lon": "101.4447363",
+    "type": "administrative",
+    "addresstype": "city"
+   },
+   {
+    "display_name": "Klang, Selangor, Malaysia",
+    "lat": "3.0833330",
+    "lon": "101.4166670",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Hulu Langat": {
+  "q": "Hulu Langat, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Hulu Langat, Selangor, Malaysia",
+    "lat": "3.0833330",
+    "lon": "101.8333330",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Gombak": {
+  "q": "Gombak, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Gombak, Selangor, Malaysia",
+    "lat": "3.3000000",
+    "lon": "101.7000000",
+    "type": "administrative",
+    "addresstype": "district"
+   },
+   {
+    "display_name": "Gombak, Majlis Perbandaran Selayang, Gombak, Selangor, 65100, Malaysia",
+    "lat": "3.2330444",
+    "lon": "101.7145742",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Sepang": {
+  "q": "Sepang, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Sepang, Selangor, Malaysia",
+    "lat": "2.8008619",
+    "lon": "101.7094012",
+    "type": "administrative",
+    "addresstype": "city"
+   },
+   {
+    "display_name": "Pekan Sepang, Sepang, Selangor, 71009, Malaysia",
+    "lat": "2.6919065",
+    "lon": "101.7519026",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Kuala Langat": {
+  "q": "Kuala Langat, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Kuala Langat, Selangor, Malaysia",
+    "lat": "2.8365619",
+    "lon": "101.4961821",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Kuala Selangor": {
+  "q": "Kuala Selangor, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Kuala Selangor, Selangor, Malaysia",
+    "lat": "3.3621022",
+    "lon": "101.3455503",
+    "type": "administrative",
+    "addresstype": "district"
+   },
+   {
+    "display_name": "Kuala Selangor, Selangor, 45000, Malaysia",
+    "lat": "3.3314558",
+    "lon": "101.2513058",
+    "type": "city",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Hulu Selangor": {
+  "q": "Hulu Selangor, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Hulu Selangor, Selangor, Malaysia",
+    "lat": "3.5367441",
+    "lon": "101.5949347",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Sabak Bernam": {
+  "q": "Sabak Bernam, Selangor, Malaysia",
+  "res": [
+   {
+    "display_name": "Sabak Bernam, Selangor, Malaysia",
+    "lat": "3.6871153",
+    "lon": "101.0580588",
+    "type": "administrative",
+    "addresstype": "district"
+   },
+   {
+    "display_name": "Sabak Bernam, Selangor, 45200, Malaysia",
+    "lat": "3.7632801",
+    "lon": "100.9844791",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "KL Town Centre": {
+  "q": "Bukit Bintang, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KA02 Kuala Lumpur, Jalan Sultan Hishamuddin, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1407803",
+    "lon": "101.6939423",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Kuala Lumpur, Jalan Tun Sambanthan, Kampung Attap, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1395162",
+    "lon": "101.6937727",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Kuala Lumpur, Jalan Sultan Hishamuddin, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1395792",
+    "lon": "101.6935843",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ }
+}

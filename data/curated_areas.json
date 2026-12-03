@@ -1,0 +1,795 @@
+{
+ "_about": "Manually curated area definitions for the KL & Selangor housing dashboard. These are NOT price data: they only say which NAPIC open-transaction rows belong to which area and where to put the pin. Prices, counts and psf are computed by housing_pipeline.py from the NAPIC file.",
+ "curated_by": "Grok Bot for Tony, 3 Dec 2026",
+ "rule_semantics": "A row matches when every given key matches: 'mukim' = Mukim column in list; 'district' = District column in list; 'any' = scheme name or road name (upper-cased) contains any keyword. State is always applied.",
+ "min_transactions": 30,
+ "areas": [
+  {
+   "id": "kl-mukim-batu",
+   "name": "Mukim Batu",
+   "level": "official",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "mukim": [
+     "Mukim Batu"
+    ]
+   },
+   "lat": 3.20728,
+   "lon": 101.67096,
+   "coord_source": "Approximate representative point (Pusat Kegiatan Komuniti Jawatankuasa Kemajuan dan Keselamatan Kampung Delima Mukim Batu WPKL); a mukim covers a wide area. OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Kepong, Segambut, Mont Kiara, Desa ParkCity, Jinjang"
+  },
+  {
+   "id": "kl-mukim-setapak",
+   "name": "Mukim Setapak",
+   "level": "official",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "mukim": [
+     "Mukim Setapak"
+    ]
+   },
+   "lat": 3.19758,
+   "lon": 101.71397,
+   "coord_source": "Approximate representative point (Setapak); a mukim covers a wide area. OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Setapak, Wangsa Maju, Sentul"
+  },
+  {
+   "id": "kl-mukim-petaling",
+   "name": "Mukim Petaling",
+   "level": "official",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "mukim": [
+     "Mukim Petaling"
+    ]
+   },
+   "lat": 3.0614,
+   "lon": 101.68708,
+   "coord_source": "Approximate representative point (SP18 Sri Petaling); a mukim covers a wide area. OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Sri Petaling, Bukit Jalil, OUG, Kuchai Lama, Sungai Besi"
+  },
+  {
+   "id": "kl-kuala-lumpur-town-centre",
+   "name": "Kuala Lumpur Town Centre",
+   "level": "official",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "mukim": [
+     "Kuala Lumpur Town Centre"
+    ]
+   },
+   "lat": 3.15595,
+   "lon": 101.71457,
+   "coord_source": "Approximate representative point (Kuala Lumpur City Centre); a mukim covers a wide area. OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "city centre: KLCC, Bukit Bintang, Chow Kit, Brickfields"
+  },
+  {
+   "id": "kl-mukim-kuala-lumpur",
+   "name": "Mukim Kuala Lumpur",
+   "level": "official",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "mukim": [
+     "Mukim Kuala Lumpur"
+    ]
+   },
+   "lat": 3.13561,
+   "lon": 101.6731,
+   "coord_source": "Approximate representative point near Bangsar/Damansara; the mukim covers western and southern KL. Based on OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Bangsar, Damansara Heights, TTDI, Brickfields, Cheras (KL part), Pantai"
+  },
+  {
+   "id": "sel-petaling",
+   "name": "Petaling district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Petaling",
+   "rule": {
+    "district": [
+     "Petaling"
+    ]
+   },
+   "lat": 3.08333,
+   "lon": 101.58333,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-klang",
+   "name": "Klang district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Klang",
+   "rule": {
+    "district": [
+     "Klang"
+    ]
+   },
+   "lat": 3.08333,
+   "lon": 101.41667,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-hulu-langat",
+   "name": "Hulu Langat district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Hulu Langat",
+   "rule": {
+    "district": [
+     "Hulu Langat"
+    ]
+   },
+   "lat": 3.08333,
+   "lon": 101.83333,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-gombak",
+   "name": "Gombak district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Gombak",
+   "rule": {
+    "district": [
+     "Gombak"
+    ]
+   },
+   "lat": 3.3,
+   "lon": 101.7,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-sepang",
+   "name": "Sepang district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Sepang",
+   "rule": {
+    "district": [
+     "Sepang"
+    ]
+   },
+   "lat": 2.80086,
+   "lon": 101.7094,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-kuala-langat",
+   "name": "Kuala Langat district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Kuala Langat",
+   "rule": {
+    "district": [
+     "Kuala Langat"
+    ]
+   },
+   "lat": 2.83656,
+   "lon": 101.49618,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-kuala-selangor",
+   "name": "Kuala Selangor district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Kuala Selangor",
+   "rule": {
+    "district": [
+     "Kuala Selangor"
+    ]
+   },
+   "lat": 3.3621,
+   "lon": 101.34555,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-hulu-selangor",
+   "name": "Hulu Selangor district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Hulu Selangor",
+   "rule": {
+    "district": [
+     "Hulu Selangor"
+    ]
+   },
+   "lat": 3.53674,
+   "lon": 101.59493,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "sel-sabak-bernam",
+   "name": "Sabak Bernam district",
+   "level": "official",
+   "state": "Selangor",
+   "district": "Sabak Bernam",
+   "rule": {
+    "district": [
+     "Sabak Bernam"
+    ]
+   },
+   "lat": 3.68712,
+   "lon": 101.05806,
+   "coord_source": "District centroid from OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-mont-kiara",
+   "name": "Mont Kiara",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "MONT KIARA",
+     "MONT' KIARA",
+     "MONTKIARA",
+     "KIARA"
+    ],
+    "mukim": [
+     "Mukim Batu"
+    ]
+   },
+   "lat": 3.17,
+   "lon": 101.65215,
+   "coord_source": "Mont Kiara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-bangsar",
+   "name": "Bangsar",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "BANGSAR"
+    ]
+   },
+   "lat": 3.12761,
+   "lon": 101.6791,
+   "coord_source": "KJ16 Bangsar; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-damansara-heights",
+   "name": "Damansara Heights",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "DAMANSARA HEIGHTS",
+     "BUKIT DAMANSARA"
+    ]
+   },
+   "lat": 3.1524,
+   "lon": 101.65845,
+   "coord_source": "Bukit Damansara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-desa-parkcity",
+   "name": "Desa ParkCity",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "DESA PARKCITY",
+     "DESA PARK CITY"
+    ]
+   },
+   "lat": 3.18638,
+   "lon": 101.63182,
+   "coord_source": "Desa ParkCity; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-ttdi",
+   "name": "TTDI",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "TAMAN TUN DR ISMAIL",
+     "TTDI",
+     "TAMAN TUN DR. ISMAIL"
+    ]
+   },
+   "lat": 3.13614,
+   "lon": 101.63074,
+   "coord_source": "KG10 Taman Tun Dr Ismail; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-bukit-jalil",
+   "name": "Bukit Jalil",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "BUKIT JALIL"
+    ]
+   },
+   "lat": 3.05335,
+   "lon": 101.68029,
+   "coord_source": "Bukit Jalil; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-sri-petaling",
+   "name": "Sri Petaling",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "SRI PETALING",
+     "SERI PETALING"
+    ]
+   },
+   "lat": 3.0614,
+   "lon": 101.68708,
+   "coord_source": "SP18 Sri Petaling; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-kepong",
+   "name": "Kepong",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "KEPONG"
+    ]
+   },
+   "lat": 3.21403,
+   "lon": 101.63484,
+   "coord_source": "Kepong; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-sentul",
+   "name": "Sentul",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "SENTUL"
+    ]
+   },
+   "lat": 3.18187,
+   "lon": 101.68861,
+   "coord_source": "KC01 Sentul; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-setapak",
+   "name": "Setapak",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "SETAPAK"
+    ]
+   },
+   "lat": 3.19758,
+   "lon": 101.71397,
+   "coord_source": "Setapak; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-wangsa-maju",
+   "name": "Wangsa Maju",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "WANGSA"
+    ]
+   },
+   "lat": 3.20578,
+   "lon": 101.73186,
+   "coord_source": "KJ3 Wangsa Maju; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-cheras-kl",
+   "name": "Cheras (KL)",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "CHERAS"
+    ]
+   },
+   "lat": 3.09919,
+   "lon": 101.73742,
+   "coord_source": "Cheras; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-taman-desa",
+   "name": "Taman Desa",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "TAMAN DESA"
+    ]
+   },
+   "lat": 3.10306,
+   "lon": 101.68502,
+   "coord_source": "Taman Desa; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-petaling-jaya",
+   "name": "Petaling Jaya",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "PETALING JAYA"
+    ]
+   },
+   "lat": 3.09888,
+   "lon": 101.64542,
+   "coord_source": "Petaling Jaya; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-ara-damansara",
+   "name": "Ara Damansara",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "ARA DAMANSARA"
+    ]
+   },
+   "lat": 3.10842,
+   "lon": 101.58665,
+   "coord_source": "KJ26 Ara Damansara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-kota-damansara",
+   "name": "Kota Damansara",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "KOTA DAMANSARA"
+    ]
+   },
+   "lat": 3.15367,
+   "lon": 101.59354,
+   "coord_source": "Kota Damansara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-subang-jaya",
+   "name": "Subang Jaya",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SUBANG JAYA",
+     "USJ"
+    ]
+   },
+   "lat": 3.05149,
+   "lon": 101.58233,
+   "coord_source": "Majlis Bandaraya Subang Jaya; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-sunway",
+   "name": "Sunway",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SUNWAY"
+    ],
+    "mukim": [
+     "Bdr Sunway",
+     "Pekan Subang Jaya",
+     "Bandar Subang Jaya",
+     "Petaling"
+    ]
+   },
+   "lat": 3.07138,
+   "lon": 101.60897,
+   "coord_source": "Bandar Sunway; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-puchong",
+   "name": "Puchong",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "PUCHONG"
+    ]
+   },
+   "lat": 3.03423,
+   "lon": 101.61703,
+   "coord_source": "Puchong; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-bandar-kinrara",
+   "name": "Bandar Kinrara",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "KINRARA"
+    ]
+   },
+   "lat": 3.04597,
+   "lon": 101.64629,
+   "coord_source": "Bandar Kinrara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-seri-kembangan",
+   "name": "Seri Kembangan",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SERI KEMBANGAN",
+     "SERDANG"
+    ]
+   },
+   "lat": 3.03406,
+   "lon": 101.70557,
+   "coord_source": "Seri Kembangan; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-shah-alam",
+   "name": "Shah Alam",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SHAH ALAM"
+    ]
+   },
+   "lat": 3.07394,
+   "lon": 101.51853,
+   "coord_source": "Shah Alam; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-setia-alam",
+   "name": "Setia Alam",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SETIA ALAM"
+    ]
+   },
+   "lat": 3.10779,
+   "lon": 101.46214,
+   "coord_source": "Setia Alam; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-kota-kemuning",
+   "name": "Kota Kemuning",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "KOTA KEMUNING"
+    ]
+   },
+   "lat": 3.0049,
+   "lon": 101.53598,
+   "coord_source": "Kota Kemuning; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-klang",
+   "name": "Klang",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "KLANG",
+     "KELANG"
+    ],
+    "district": [
+     "Klang"
+    ]
+   },
+   "lat": 3.04484,
+   "lon": 101.44474,
+   "coord_source": "Bandaraya Klang; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-cyberjaya",
+   "name": "Cyberjaya",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "CYBERJAYA"
+    ]
+   },
+   "lat": 2.93389,
+   "lon": 101.64556,
+   "coord_source": "Cyberjaya; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-sepang",
+   "name": "Sepang",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SEPANG",
+     "SALAK TINGGI"
+    ],
+    "district": [
+     "Sepang"
+    ]
+   },
+   "lat": 2.80086,
+   "lon": 101.7094,
+   "coord_source": "Sepang; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-kajang",
+   "name": "Kajang",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "KAJANG"
+    ],
+    "mukim": [
+     "Bandar Kajang",
+     "Kajang",
+     "Pekan Kajang"
+    ]
+   },
+   "lat": 2.99484,
+   "lon": 101.78966,
+   "coord_source": "Majlis Perbandaran Kajang; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-bangi",
+   "name": "Bangi",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "BANGI"
+    ]
+   },
+   "lat": 2.95408,
+   "lon": 101.781,
+   "coord_source": "Bandar Baru Bangi; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-semenyih",
+   "name": "Semenyih",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "SEMENYIH"
+    ]
+   },
+   "lat": 2.94739,
+   "lon": 101.84599,
+   "coord_source": "Semenyih; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-cheras-selangor",
+   "name": "Cheras (Selangor)",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "CHERAS"
+    ]
+   },
+   "lat": 3.0585,
+   "lon": 101.77458,
+   "coord_source": "Kompleks Penghulu Mukim Cheras; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-ampang",
+   "name": "Ampang",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "AMPANG"
+    ]
+   },
+   "lat": 3.15026,
+   "lon": 101.76021,
+   "coord_source": "AG18 Ampang; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-rawang",
+   "name": "Rawang",
+   "level": "neighbourhood",
+   "state": "Selangor",
+   "district": null,
+   "rule": {
+    "any": [
+     "RAWANG"
+    ]
+   },
+   "lat": 3.3189,
+   "lon": 101.57502,
+   "coord_source": "KA10 Rawang; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-sri-hartamas",
+   "name": "Sri Hartamas",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "HARTAMAS"
+    ]
+   },
+   "lat": 3.15792,
+   "lon": 101.64742,
+   "coord_source": "Sri Hartamas; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-segambut",
+   "name": "Segambut",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "SEGAMBUT"
+    ]
+   },
+   "lat": 3.18644,
+   "lon": 101.6642,
+   "coord_source": "KA05 Segambut; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-klcc",
+   "name": "KLCC",
+   "level": "neighbourhood",
+   "state": "Kuala Lumpur",
+   "district": null,
+   "rule": {
+    "any": [
+     "KLCC"
+    ]
+   },
+   "lat": 3.15595,
+   "lon": 101.71457,
+   "coord_source": "Kuala Lumpur City Centre; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  }
+ ]
+}

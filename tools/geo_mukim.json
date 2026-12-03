@@ -1,0 +1,436 @@
+{
+ "KL|Mukim Batu": {
+  "q": "Mukim Batu, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Pusat Kegiatan Komuniti Jawatankuasa Kemajuan dan Keselamatan Kampung Delima Mukim Batu WPKL, Jalan Sibu 1, Taman Wahyu, Jinjang, Kepong, Kuala Lumpur, 52000, Malaysia",
+    "lat": "3.2072778",
+    "lon": "101.6709570",
+    "type": "community_centre",
+    "addresstype": "amenity"
+   }
+  ]
+ },
+ "KL|Mukim Kuala Lumpur": {
+  "q": "Mukim Kuala Lumpur, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Lebuhraya Bertingkat Ampang - Kuala Lumpur, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 50538, Malaysia",
+    "lat": "3.1648471",
+    "lon": "101.7351910",
+    "type": "motorway",
+    "addresstype": "motorway"
+   },
+   {
+    "display_name": "Lebuhraya Bertingkat Ampang - Kuala Lumpur, Ulu Kelang, Kuala Lumpur, Gombak, Selangor, 50538, Malaysia",
+    "lat": "3.1645837",
+    "lon": "101.7350031",
+    "type": "motorway",
+    "addresstype": "motorway"
+   }
+  ]
+ },
+ "KL|Mukim Petaling": {
+  "q": "Mukim Petaling, Kuala Lumpur",
+  "res": []
+ },
+ "KL|Mukim Setapak": {
+  "q": "Mukim Setapak, Kuala Lumpur",
+  "res": []
+ },
+ "KL|Kuala Lumpur Town Centre": {
+  "q": "Bandar Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "ERL Bandar Tasik Selatan, Jalan 17/141, Kampung Malaysia Tambahan, Kuala Lumpur, 57100, Malaysia",
+    "lat": "3.0763092",
+    "lon": "101.7103396",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "SP15 Bandar Tasik Selatan, Jalan Lingkaran Tengah 2, Bandar Tun Razak, Sungai Besi, Kuala Lumpur, 57100, Malaysia",
+    "lat": "3.0760972",
+    "lon": "101.7114467",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Bandar Tasik Selatan, Jalan Lingkaran Tengah 2, Bandar Tun Razak, Sungai Besi, Kuala Lumpur, 57100, Malaysia",
+    "lat": "3.0760669",
+    "lon": "101.7113108",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "SEL|Kelang": {
+  "q": "Mukim Kelang, Klang, Selangor",
+  "res": [
+   {
+    "display_name": "Lorong Selangor, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2097337",
+    "lon": "101.7506444",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   },
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2116467",
+    "lon": "101.7468263",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   },
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53100, Malaysia",
+    "lat": "3.2137792",
+    "lon": "101.7460239",
+    "type": "residential",
+    "addresstype": "residential"
+   }
+  ]
+ },
+ "SEL|Bandar Petaling Jaya": {
+  "q": "Mukim Bandar Petaling Jaya, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Kapar": {
+  "q": "Mukim Kapar, Klang, Selangor",
+  "res": [
+   {
+    "display_name": "Balai Penghulu Mukim Kapar, Jalan Rantau Panjang, Taman Klang Utama, Bandaraya Klang, Klang, Selangor, 42100, Malaysia",
+    "lat": "3.0696028",
+    "lon": "101.4123977",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Cheras": {
+  "q": "Mukim Cheras, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Kompleks Penghulu Mukim Cheras, Lebuhraya Cheras\u2013Kajang, Kampung Batu 10, Cheras, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43200, Malaysia",
+    "lat": "3.0585039",
+    "lon": "101.7745790",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Bukit Raja": {
+  "q": "Mukim Bukit Raja, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Petaling": {
+  "q": "Mukim Petaling, Petaling, Selangor",
+  "res": [
+   {
+    "display_name": "Pejabat Penghulu Mukim Petaling 1 & 2, Lorong 3, Kampung Sri Langkas, Kampung Tengah, Puchong, Majlis Bandaraya Subang Jaya, Petaling, Selangor, 47100, Malaysia",
+    "lat": "3.0146587",
+    "lon": "101.5895819",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Dengkil": {
+  "q": "Mukim Dengkil, Sepang, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Subang Jaya": {
+  "q": "Mukim Pekan Subang Jaya, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Semenyih": {
+  "q": "Mukim Semenyih, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Kompleks Penghulu Mukim Semenyih, Jalan Semenyih, Semenyih, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43500, Malaysia",
+    "lat": "2.9497016",
+    "lon": "101.8464775",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Bandar Serendah": {
+  "q": "Mukim Bandar Serendah, Hulu Selangor, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Ampang": {
+  "q": "Mukim Bandar Ampang, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Sungai Buluh": {
+  "q": "Mukim Sungai Buluh, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Damansara": {
+  "q": "Mukim Damansara, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Kinrara": {
+  "q": "Mukim Pekan Kinrara, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Ijok": {
+  "q": "Mukim Ijok, Kuala Selangor, Selangor",
+  "res": [
+   {
+    "display_name": "Balai Kediaman Penghulu Mukim Api-Api / Ijok, Jalan Kapar - Kuala Selangor, Assam Jawa, Kuala Selangor, Selangor, 45700, Malaysia",
+    "lat": "3.2977014",
+    "lon": "101.2904061",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Rawang": {
+  "q": "Mukim Rawang, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Kajang": {
+  "q": "Mukim Kajang, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Rumah/Balai Penghulu Mukim Kajang 2, Persiaran Wawasan, Bangi Lama, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43600, Malaysia",
+    "lat": "2.9257494",
+    "lon": "101.7621717",
+    "type": "yes",
+    "addresstype": "building"
+   },
+   {
+    "display_name": "Jalan Datuk Mukim Sayak, Kampung Paya Tanjung, Beranang, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43700, Malaysia",
+    "lat": "2.8707870",
+    "lon": "101.8772064",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   }
+  ]
+ },
+ "SEL|Klang": {
+  "q": "Mukim Klang, Klang, Selangor",
+  "res": [
+   {
+    "display_name": "Lorong Selangor, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2097337",
+    "lon": "101.7506444",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   },
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2116467",
+    "lon": "101.7468263",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   },
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53100, Malaysia",
+    "lat": "3.2137792",
+    "lon": "101.7460239",
+    "type": "residential",
+    "addresstype": "residential"
+   }
+  ]
+ },
+ "SEL|Tanjung 12": {
+  "q": "Mukim Tanjung 12, Kuala Langat, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Kajang": {
+  "q": "Mukim Bandar Kajang, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Selayang": {
+  "q": "Mukim Bandar Selayang, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Kepong": {
+  "q": "Mukim Bandar Kepong, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Hulu Kelang": {
+  "q": "Mukim Bandar Hulu Kelang, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Cheras": {
+  "q": "Mukim Pekan Cheras, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Kundang": {
+  "q": "Mukim Bandar Kundang, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Shah Alam": {
+  "q": "Mukim Bandar Shah Alam, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Baru Bangi": {
+  "q": "Mukim Bandar Baru Bangi, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Beranang": {
+  "q": "Mukim Beranang, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Komepleks Penghulu Mukim Beranang, Jalan Kajang-Seremban, Kampung Paya Tanjung, Beranang, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43700, Malaysia",
+    "lat": "2.8745222",
+    "lon": "101.8720500",
+    "type": "bus_stop",
+    "addresstype": "highway"
+   },
+   {
+    "display_name": "Jalan Datuk Mukim Sayak, Kampung Paya Tanjung, Beranang, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43700, Malaysia",
+    "lat": "2.8707870",
+    "lon": "101.8772064",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   }
+  ]
+ },
+ "SEL|Bandar Kelang": {
+  "q": "Mukim Bandar Kelang, Klang, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Subang Jaya": {
+  "q": "Mukim Bandar Subang Jaya, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Baru Sg Buluh": {
+  "q": "Mukim Pekan Baru Sg Buluh, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Ampang": {
+  "q": "Mukim Ampang, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 55300, Malaysia",
+    "lat": "3.1220456",
+    "lon": "101.7635001",
+    "type": "administrative",
+    "addresstype": "city_district"
+   }
+  ]
+ },
+ "SEL|Bdr Sri Damansara": {
+  "q": "Mukim Bdr Sri Damansara, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Cheras": {
+  "q": "Mukim Bandar Cheras, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Puchong Perdana": {
+  "q": "Mukim Pekan Puchong Perdana, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Serendah": {
+  "q": "Mukim Serendah, Hulu Selangor, Selangor",
+  "res": [
+   {
+    "display_name": "Balai Penghulu Mukim Serendah, Jalan Dato Harun, Taman Idaman, Kampung Dato Harun, Serendah, Hulu Selangor, Selangor, 48200, Malaysia",
+    "lat": "3.3671732",
+    "lon": "101.6104860",
+    "type": "government",
+    "addresstype": "office"
+   }
+  ]
+ },
+ "SEL|Hulu Langat": {
+  "q": "Mukim Hulu Langat, Hulu Langat, Selangor",
+  "res": [
+   {
+    "display_name": "Persatuan Penduduk-Penduduk Kampung Tasik Ampang Selangor (Gelanggang Bola Keranjang), Lebuhraya Bertingkat Sungai Besi\u2013Ulu Klang, Kampung Indah Permai, Kampung Tasik Permai, Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 43100, Malaysia",
+    "lat": "3.1328503",
+    "lon": "101.7812878",
+    "type": "pitch",
+    "addresstype": "leisure"
+   },
+   {
+    "display_name": "Persatuan Kebajikan Kim Eng Yee Aik Ampang Selangor, 1098, Jalan 12B, Kampung Baru Ampang, Pandan Indah, Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 68000, Malaysia",
+    "lat": "3.1354232",
+    "lon": "101.7604828",
+    "type": "ngo",
+    "addresstype": "office"
+   },
+   {
+    "display_name": "Persatuan Penduduk-Penduduk Kampung Tasik Ampang Selangor (Gelanggang Badminton), Lebuhraya Bertingkat Sungai Besi\u2013Ulu Klang, Kampung Indah Permai, Kampung Tasik Permai, Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 43100, Malaysia",
+    "lat": "3.1325093",
+    "lon": "101.7814424",
+    "type": "pitch",
+    "addresstype": "leisure"
+   }
+  ]
+ },
+ "SEL|Batu": {
+  "q": "Mukim Batu, Gombak, Selangor",
+  "res": [
+   {
+    "display_name": "Balai Mukim Batu, Jalan Sungai Tua, Kampung Sungai Tua Baharu, Kampung Laksamana, Batu Caves, Majlis Perbandaran Selayang, Gombak, Selangor, 68100, Malaysia",
+    "lat": "3.2484243",
+    "lon": "101.6746876",
+    "type": "bus_stop",
+    "addresstype": "highway"
+   },
+   {
+    "display_name": "Balai Mukim Batu (Opp), Jalan Sungai Tua, Kampung Dato Karim, Kampung Laksamana, Batu Caves, Majlis Perbandaran Selayang, Gombak, Selangor, 68100, Malaysia",
+    "lat": "3.2478434",
+    "lon": "101.6746655",
+    "type": "bus_stop",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "SEL|Pekan Bukit Bisa": {
+  "q": "Mukim Pekan Bukit Bisa, Sepang, Selangor",
+  "res": []
+ },
+ "SEL|Bandar Rawang": {
+  "q": "Mukim Bandar Rawang, Gombak, Selangor",
+  "res": []
+ },
+ "SEL|Bdr Sunway": {
+  "q": "Mukim Bdr Sunway, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Serdang": {
+  "q": "Mukim Pekan Serdang, Petaling, Selangor",
+  "res": []
+ },
+ "SEL|Hulu Klang": {
+  "q": "Mukim Hulu Klang, Gombak, Selangor",
+  "res": [
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2116467",
+    "lon": "101.7468263",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   },
+   {
+    "display_name": "Lorong Selangor, Gaya Aparments, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53100, Malaysia",
+    "lat": "3.2137792",
+    "lon": "101.7460239",
+    "type": "residential",
+    "addresstype": "residential"
+   },
+   {
+    "display_name": "Lorong Selangor, Taman Melawati, Ulu Kelang, Majlis Perbandaran Ampang Jaya, Gombak, Selangor, 53300, Malaysia",
+    "lat": "3.2125600",
+    "lon": "101.7471471",
+    "type": "unclassified",
+    "addresstype": "unclassified"
+   }
+  ]
+ },
+ "SEL|Pekan Kajang": {
+  "q": "Mukim Pekan Kajang, Hulu Langat, Selangor",
+  "res": []
+ },
+ "SEL|Pekan Puchong Jaya": {
+  "q": "Mukim Pekan Puchong Jaya, Petaling, Selangor",
+  "res": []
+ }
+}
