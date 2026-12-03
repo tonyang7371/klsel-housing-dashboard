@@ -1,0 +1,6 @@
+# downloaded source files and the generated database (rebuild with: python housing_pipeline.py)
+data/raw/
+data/*.sqlite
+__pycache__/
+*.pyc
+tools/*.log

@@ -1,0 +1,712 @@
+{
+ "Mont Kiara": {
+  "q": "Mont Kiara, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Mont Kiara, Kuala Lumpur, Malaysia",
+    "lat": "3.1699988",
+    "lon": "101.6521467",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Bangsar": {
+  "q": "Bangsar, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KJ16 Bangsar, Jalan Bangsar, Bangsar, Kuala Lumpur, 59000, Malaysia",
+    "lat": "3.1276122",
+    "lon": "101.6790987",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Bangsar, Jalan Bangsar, Bangsar, Kuala Lumpur, 59000, Malaysia",
+    "lat": "3.1275364",
+    "lon": "101.6790964",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Bangsar, Kuala Lumpur, 59100, Malaysia",
+    "lat": "3.1308300",
+    "lon": "101.6694400",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Desa ParkCity": {
+  "q": "Desa ParkCity, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Desa ParkCity, Kepong, Kuala Lumpur, Malaysia",
+    "lat": "3.1863832",
+    "lon": "101.6318156",
+    "type": "quarter",
+    "addresstype": "quarter"
+   },
+   {
+    "display_name": "DESA PARKCITY, 3rd drain path, ParkCity Heights, Desa ParkCity, Palimbayan, Kepong, Kuala Lumpur, 52200, Malaysia",
+    "lat": "3.1818947",
+    "lon": "101.6346037",
+    "type": "artwork",
+    "addresstype": "tourism"
+   }
+  ]
+ },
+ "Damansara Heights": {
+  "q": "Bukit Damansara, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Bukit Damansara, Kuala Lumpur, 50490, Malaysia",
+    "lat": "3.1523954",
+    "lon": "101.6584455",
+    "type": "residential",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Bukit Jalil": {
+  "q": "Bukit Jalil, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Bukit Jalil, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0533462",
+    "lon": "101.6802937",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "SP17 Bukit Jalil, Jalan Merah Caga, Sri Petaling, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0581312",
+    "lon": "101.6922194",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Bukit Jalil, Jalan Merah Caga, Sri Petaling, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0581476",
+    "lon": "101.6922163",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Kepong": {
+  "q": "Kepong, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Kepong, Kuala Lumpur, 52100, Malaysia",
+    "lat": "3.2140294",
+    "lon": "101.6348420",
+    "type": "town",
+    "addresstype": "town"
+   },
+   {
+    "display_name": "KA06 Kepong, Jalan Kuang Bulan, Taman Kepong, Kepong, Kuala Lumpur, 52100, Malaysia",
+    "lat": "3.2028384",
+    "lon": "101.6373867",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Kepong, Jalan Burung Garuda, Taman Bukit Maluri, Kepong, Kuala Lumpur, 52100, Malaysia",
+    "lat": "3.2027324",
+    "lon": "101.6373342",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Wangsa Maju": {
+  "q": "Wangsa Maju, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KJ3 Wangsa Maju, Jalan 1/27A, Wangsa Maju, Kuala Lumpur, 53300, Malaysia",
+    "lat": "3.2057782",
+    "lon": "101.7318615",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Wangsa Maju, Jalan 1/27A, Wangsa Maju, Kuala Lumpur, 53300, Malaysia",
+    "lat": "3.2057139",
+    "lon": "101.7318520",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Wangsa Maju, Jalan 16/27B, Taman Desa Setapak, Wangsa Maju, Kuala Lumpur, 53300, Malaysia",
+    "lat": "3.2058319",
+    "lon": "101.7319177",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Setapak": {
+  "q": "Setapak, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Setapak, Kampung Padang Balang, Kuala Lumpur, 53000, Malaysia",
+    "lat": "3.1975774",
+    "lon": "101.7139655",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Sentul": {
+  "q": "Sentul, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KC01 Sentul, Jalan Perhentian, Sentul, Kuala Lumpur, 51000, Malaysia",
+    "lat": "3.1818650",
+    "lon": "101.6886070",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Sentul, Jalan Perhentian, Sentul, Kuala Lumpur, 51000, Malaysia",
+    "lat": "3.1822891",
+    "lon": "101.6887547",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "AG2 SP2 Sentul, Jalan 2/48A, Sentul, Kuala Lumpur, 51000, Malaysia",
+    "lat": "3.1786115",
+    "lon": "101.6954799",
+    "type": "station",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Cheras": {
+  "q": "Cheras, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Cheras, Kuala Lumpur, Malaysia",
+    "lat": "3.0991919",
+    "lon": "101.7374229",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "SP12 Cheras, Lebuhraya Maju, Bandar Sri Permaisuri, Kuala Lumpur, 55720, Malaysia",
+    "lat": "3.1126500",
+    "lon": "101.7142958",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Cheras, Lebuhraya Maju, Bandar Sri Permaisuri, Kuala Lumpur, 55720, Malaysia",
+    "lat": "3.1127356",
+    "lon": "101.7143246",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Setia Alam": {
+  "q": "Setia Alam, Shah Alam",
+  "res": [
+   {
+    "display_name": "Setia Alam, Shah Alam, Petaling, Selangor, 41050, Malaysia",
+    "lat": "3.1077904",
+    "lon": "101.4621432",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Setia Alam, Lebuhraya NKVE, Seksyen U11, Shah Alam, Petaling, Selangor, 40000, Malaysia",
+    "lat": "3.0937502",
+    "lon": "101.5020702",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   },
+   {
+    "display_name": "Setia Alam, Lebuhraya NKVE, Seksyen U12, Shah Alam, Petaling, Selangor, 40000, Malaysia",
+    "lat": "3.0854394",
+    "lon": "101.4908182",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "Puchong": {
+  "q": "Puchong, Selangor",
+  "res": [
+   {
+    "display_name": "Puchong, Majlis Bandaraya Subang Jaya, Petaling, Selangor, 47160, Malaysia",
+    "lat": "3.0342324",
+    "lon": "101.6170345",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Shah Alam": {
+  "q": "Shah Alam, Selangor",
+  "res": [
+   {
+    "display_name": "Shah Alam, Petaling, Selangor, Malaysia",
+    "lat": "3.0739429",
+    "lon": "101.5185278",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Subang Jaya": {
+  "q": "Subang Jaya, Selangor",
+  "res": [
+   {
+    "display_name": "Majlis Bandaraya Subang Jaya, Petaling, Selangor, Malaysia",
+    "lat": "3.0514870",
+    "lon": "101.5823339",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Petaling Jaya": {
+  "q": "Petaling Jaya, Selangor",
+  "res": [
+   {
+    "display_name": "Petaling Jaya, Petaling, Selangor, Malaysia",
+    "lat": "3.0988792",
+    "lon": "101.6454202",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Cyberjaya": {
+  "q": "Cyberjaya, Selangor",
+  "res": [
+   {
+    "display_name": "Cyberjaya, Sepang, Selangor, Malaysia",
+    "lat": "2.9338908",
+    "lon": "101.6455587",
+    "type": "administrative",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Kajang": {
+  "q": "Kajang, Selangor",
+  "res": [
+   {
+    "display_name": "Majlis Perbandaran Kajang, Hulu Langat, Selangor, Malaysia",
+    "lat": "2.9948437",
+    "lon": "101.7896595",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Bangi": {
+  "q": "Bandar Baru Bangi, Selangor",
+  "res": [
+   {
+    "display_name": "Bandar Baru Bangi, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43650, Malaysia",
+    "lat": "2.9540793",
+    "lon": "101.7810018",
+    "type": "administrative",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Rawang": {
+  "q": "Rawang, Selangor",
+  "res": [
+   {
+    "display_name": "KA10 Rawang, Lebuhraya Rawang, Pekan Lama Rawang, Kampung Melayu Pekan Rawang, Rawang, Majlis Perbandaran Selayang, Gombak, Selangor, 48000, Malaysia",
+    "lat": "3.3189044",
+    "lon": "101.5750187",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Rawang, Lebuhraya Rawang, Pekan Lama Rawang, Kampung Melayu Pekan Rawang, Rawang, Majlis Perbandaran Selayang, Gombak, Selangor, 48000, Malaysia",
+    "lat": "3.3194747",
+    "lon": "101.5748537",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Rawang, Majlis Perbandaran Selayang, Gombak, Selangor, 48000, Malaysia",
+    "lat": "3.3197692",
+    "lon": "101.5773144",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Sunway": {
+  "q": "Bandar Sunway, Selangor",
+  "res": [
+   {
+    "display_name": "Bandar Sunway, Majlis Bandaraya Subang Jaya, Petaling, Selangor, 46150, Malaysia",
+    "lat": "3.0713838",
+    "lon": "101.6089714",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Bandar Sunway, PJS 11, Bandar Sunway, Puchong, Majlis Bandaraya Subang Jaya, Petaling, Selangor, Malaysia",
+    "lat": "3.0699817",
+    "lon": "101.6078922",
+    "type": "retail",
+    "addresstype": "retail"
+   }
+  ]
+ },
+ "Ara Damansara": {
+  "q": "Ara Damansara, Selangor",
+  "res": [
+   {
+    "display_name": "KJ26 Ara Damansara, Jalan PJU 1A/44, PJU 1A, Ara Damansara, Petaling Jaya, Petaling, Selangor, 47302, Malaysia",
+    "lat": "3.1084172",
+    "lon": "101.5866485",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Ara Damansara, Jalan PJU 1A/44, PJU 1A, Ara Damansara, Petaling Jaya, Petaling, Selangor, 47302, Malaysia",
+    "lat": "3.1083880",
+    "lon": "101.5867154",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Ara Damansara, Petaling Jaya, Petaling, Selangor, 47302, Malaysia",
+    "lat": "3.1140098",
+    "lon": "101.5803249",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Kota Kemuning": {
+  "q": "Kota Kemuning, Shah Alam",
+  "res": [
+   {
+    "display_name": "Kota Kemuning, Seksyen 31, Shah Alam, Klang, Selangor, Malaysia",
+    "lat": "3.0048977",
+    "lon": "101.5359803",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Kota Kemuning, Lebuhraya Shah Alam, Seksyen 33, Shah Alam, Klang, Selangor, 40350, Malaysia",
+    "lat": "3.0132317",
+    "lon": "101.5355058",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   },
+   {
+    "display_name": "Kota Kemuning, Lebuhraya Shah Alam, Seksyen 33, Shah Alam, Klang, Selangor, 40400, Malaysia",
+    "lat": "3.0180201",
+    "lon": "101.5390121",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "Sepang": {
+  "q": "Sepang, Selangor",
+  "res": [
+   {
+    "display_name": "Sepang, Selangor, Malaysia",
+    "lat": "2.8008619",
+    "lon": "101.7094012",
+    "type": "administrative",
+    "addresstype": "city"
+   },
+   {
+    "display_name": "Pekan Sepang, Sepang, Selangor, 71009, Malaysia",
+    "lat": "2.6919065",
+    "lon": "101.7519026",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Klang": {
+  "q": "Klang, Selangor",
+  "res": [
+   {
+    "display_name": "Bandaraya Klang, Klang, Selangor, Malaysia",
+    "lat": "3.0448394",
+    "lon": "101.4447363",
+    "type": "administrative",
+    "addresstype": "city"
+   },
+   {
+    "display_name": "Klang, Selangor, Malaysia",
+    "lat": "3.0833330",
+    "lon": "101.4166670",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Kota Damansara": {
+  "q": "Kota Damansara, Selangor",
+  "res": [
+   {
+    "display_name": "Kota Damansara, Petaling Jaya, Petaling, Selangor, 47810, Malaysia",
+    "lat": "3.1536719",
+    "lon": "101.5935440",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "KG06 Kota Damansara, Persiaran Surian, PJU 5, Kota Damansara, Petaling Jaya, Petaling, Selangor, 47810, Malaysia",
+    "lat": "3.1501911",
+    "lon": "101.5787337",
+    "type": "station",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Sri Hartamas": {
+  "q": "Sri Hartamas, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Sri Hartamas, Kuala Lumpur, Malaysia",
+    "lat": "3.1579157",
+    "lon": "101.6474206",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Sri Hartamas, Kuala Lumpur, 50480, Malaysia",
+    "lat": "3.1618463",
+    "lon": "101.6500542",
+    "type": "quarter",
+    "addresstype": "quarter"
+   },
+   {
+    "display_name": "Sri Hartamas, Lebuhraya Sprint (Kerinchi Link), Sri Hartamas, Kuala Lumpur, 50490, Malaysia",
+    "lat": "3.1560721",
+    "lon": "101.6464064",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "TTDI": {
+  "q": "Taman Tun Dr Ismail, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KG10 Taman Tun Dr Ismail, Jalan Damansara, Kuala Lumpur, 60000, Malaysia",
+    "lat": "3.1361414",
+    "lon": "101.6307373",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Taman Tun Dr Ismail, Kuala Lumpur, 60000, Malaysia",
+    "lat": "3.1508079",
+    "lon": "101.6249189",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Ampang": {
+  "q": "Ampang, Selangor",
+  "res": [
+   {
+    "display_name": "AG18 Ampang, Lebuhraya Bertingkat Sungai Besi\u2013Ulu Klang, Taman Dagang, Pandan Indah, Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 68000, Malaysia",
+    "lat": "3.1502555",
+    "lon": "101.7602101",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Ampang, Lebuhraya Bertingkat Sungai Besi\u2013Ulu Klang, Taman Dagang, Pandan Indah, Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 68000, Malaysia",
+    "lat": "3.1505141",
+    "lon": "101.7600712",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Ampang, Majlis Perbandaran Ampang Jaya, Hulu Langat, Selangor, 55300, Malaysia",
+    "lat": "3.1220456",
+    "lon": "101.7635001",
+    "type": "administrative",
+    "addresstype": "city_district"
+   }
+  ]
+ },
+ "Semenyih": {
+  "q": "Semenyih, Selangor",
+  "res": [
+   {
+    "display_name": "Semenyih, Majlis Perbandaran Kajang, Hulu Langat, Selangor, 43500, Malaysia",
+    "lat": "2.9473911",
+    "lon": "101.8459911",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Seri Kembangan": {
+  "q": "Seri Kembangan, Selangor",
+  "res": [
+   {
+    "display_name": "Seri Kembangan, Majlis Bandaraya Subang Jaya, Petaling, Selangor, 43300, Malaysia",
+    "lat": "3.0340649",
+    "lon": "101.7055684",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Bandar Kinrara": {
+  "q": "Bandar Kinrara, Puchong",
+  "res": [
+   {
+    "display_name": "Bandar Kinrara, Puchong, Majlis Bandaraya Subang Jaya, Petaling, Selangor, Malaysia",
+    "lat": "3.0459676",
+    "lon": "101.6462933",
+    "type": "administrative",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Sri Petaling": {
+  "q": "Sri Petaling, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "SP18 Sri Petaling, Lebuhraya Maju, Sri Petaling, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0614037",
+    "lon": "101.6870765",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Sri Petaling, Lebuhraya Maju, Sri Petaling, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0615460",
+    "lon": "101.6870867",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Sri Petaling, Kuala Lumpur, 57000, Malaysia",
+    "lat": "3.0679539",
+    "lon": "101.6929913",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Old Klang Road": {
+  "q": "Old Klang Road, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Jalan Klang Lama, Taman Desa, Kuala Lumpur, 50614, Malaysia",
+    "lat": "3.1105848",
+    "lon": "101.6783175",
+    "type": "primary",
+    "addresstype": "primary"
+   },
+   {
+    "display_name": "Jalan Klang Lama, Seputeh, Kuala Lumpur, 50614, Malaysia",
+    "lat": "3.1171826",
+    "lon": "101.6791095",
+    "type": "primary",
+    "addresstype": "primary"
+   },
+   {
+    "display_name": "Jalan Klang Lama, Taman Skyline, Taman OUG, Kuala Lumpur, 58200, Malaysia",
+    "lat": "3.0838234",
+    "lon": "101.6714241",
+    "type": "primary",
+    "addresstype": "primary"
+   }
+  ]
+ },
+ "Taman Desa": {
+  "q": "Taman Desa, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "Taman Desa, Kuala Lumpur, 58100, Malaysia",
+    "lat": "3.1030637",
+    "lon": "101.6850208",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Segambut": {
+  "q": "Segambut, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KA05 Segambut, Jalan Kelapa Butan, Segambut, Kepong, Kuala Lumpur, 51200, Malaysia",
+    "lat": "3.1864418",
+    "lon": "101.6641964",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Segambut, Jalan Kelapa Butan, Segambut, Kepong, Kuala Lumpur, 51200, Malaysia",
+    "lat": "3.1864172",
+    "lon": "101.6641977",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Segambut, Kepong, Kuala Lumpur, 51200, Malaysia",
+    "lat": "3.1871476",
+    "lon": "101.6644890",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Bukit Bintang": {
+  "q": "Bukit Bintang, Kuala Lumpur",
+  "res": [
+   {
+    "display_name": "KA02 Kuala Lumpur, Jalan Sultan Hishamuddin, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1407803",
+    "lon": "101.6939423",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Kuala Lumpur, Jalan Tun Sambanthan, Kampung Attap, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1395162",
+    "lon": "101.6937727",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Kuala Lumpur, Jalan Sultan Hishamuddin, Bukit Bintang, Kuala Lumpur, 50000, Malaysia",
+    "lat": "3.1395792",
+    "lon": "101.6935843",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "KLCC": {
+  "q": "Kuala Lumpur City Centre",
+  "res": [
+   {
+    "display_name": "Kuala Lumpur City Centre, Bukit Bintang, Kuala Lumpur, 50088, Malaysia",
+    "lat": "3.1559503",
+    "lon": "101.7145746",
+    "type": "quarter",
+    "addresstype": "quarter"
+   }
+  ]
+ }
+}
