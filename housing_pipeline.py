@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""KL & Selangor housing prices: public data -> SQLite -> self-contained dashboard.html
+"""KL, Selangor & Penang housing prices: public data -> SQLite -> self-contained dashboard.html
 
 Standard library only. Sources (all public, fetched live unless --offline):
   1. NAPIC / JPPH Malaysian House Price Index (MHPI) quarterly tables (.xlsx): state, type and
      district averages and indices.  https://napic.jpph.gov.my/en/archives/indeks-harga-rumah-malaysia
   2. NAPIC Open Sales Data (Tableau Public export): individual residential transfers for
-     WP Kuala Lumpur and Selangor -> area medians, psf, counts.  https://napic.jpph.gov.my/en/open-sales-data
+     WP Kuala Lumpur, Selangor and Pulau Pinang -> area medians, psf, counts.  https://napic.jpph.gov.my/en/open-sales-data
   3. Bank Negara Malaysia NSDP FSI07: national MHPI and annual change (cross-check).
   4. DOSM household income by state (data.gov.my, CC BY 4.0): price-to-income ratios.
   5. BNM Open API: SGD/MYR exchange rate and the Overnight Policy Rate.
@@ -43,6 +43,8 @@ CHART_JS = "https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"
 CHART_JS_SRI = "sha256-0q+JdOlScWOHcunpUk21uab1jW7C1deBQARHtKMcaB4="
 
 SQM_TO_SQFT = 10.7639
+STATES = ("Kuala Lumpur", "Selangor", "Penang")          # dashboard state labels
+NAPIC_STATE = {"Kuala Lumpur": "Kuala Lumpur", "Selangor": "Selangor", "Penang": "Pulau Pinang", "Malaysia": "Malaysia"}
 TYPE_GROUPS = {  # NAPIC open-data property type -> dashboard group
     "Condominium/Apartment": "highrise", "Flat": "highrise",
     "Low-Cost Flat": "lowcost", "Low-Cost House": "lowcost",
@@ -272,7 +274,8 @@ def napic_mhpi(offline):
     long = {}
     for sheet, region in [("TABLE 1.0", "Malaysia"), ("Table 1.1", "Kuala Lumpur"), ("Table 2.1", "Selangor"),
                           ("Table 1.2", "KL terraced regions"), ("Table 1.3", "KL high-rise regions"),
-                          ("Table 2.2", "Selangor terraced districts"), ("Table 2.3", "Selangor high-rise districts")]:
+                          ("Table 2.2", "Selangor terraced districts"), ("Table 2.3", "Selangor high-rise districts"),
+                          ("Table 4.1", "Penang"), ("Table 4.2", "Penang terraced regions"), ("Table 4.3", "Penang high-rise regions")]:
         ser, prelim = long_table(wb[sheet])
         meta["prelim"].update(prelim)
         long[region] = ser
@@ -296,9 +299,15 @@ def num(s):
     except ValueError:
         return None
 
+def mukim_name(v):
+    """Penang (and some other) mukims are numbered or lettered in the file: show them as 'Mukim 12'."""
+    v = v.strip()
+    return f"Mukim {v}" if re.fullmatch(r"\d+|[A-Za-z]", v) else v
+
 def napic_transactions(offline):
     rows, meta = [], {}
-    for state, param, fname in [("Kuala Lumpur", "WP Kuala Lumpur", "napic_open_kl.csv"), ("Selangor", "Selangor", "napic_open_selangor.csv")]:
+    for state, param, fname in [("Kuala Lumpur", "WP Kuala Lumpur", "napic_open_kl.csv"), ("Selangor", "Selangor", "napic_open_selangor.csv"),
+                                ("Penang", "Pulau Pinang", "napic_open_penang.csv")]:
         path, how = cached(fname, TABLEAU_CSV + urllib.parse.quote(param), offline, timeout=240)
         meta[state] = how
         with open(path, encoding="utf-8-sig", newline="") as f:
@@ -313,7 +322,7 @@ def napic_transactions(offline):
                 price = num(x[ix["Transaction Price"]])
                 if not price or ptype not in TYPE_GROUPS:
                     continue
-                rows.append(dict(state=state, district=x[ix["District"]].strip(), mukim=x[ix["Mukim"]].strip(),
+                rows.append(dict(state=state, district=x[ix["District"]].strip(), mukim=mukim_name(x[ix["Mukim"]]),
                                  month=parse_month(x[ix["Month, Year of Transaction Date"]]), ptype=ptype,
                                  grp=TYPE_GROUPS[ptype], scheme=x[ix["Scheme Name/Area"]].strip(), road=x[ix["Road Name"]].strip(),
                                  tenure=x[ix["Tenure"]].strip(), price=price, land_sqm=num(x[ix["Land/Parcel Area"]]),
@@ -353,10 +362,7 @@ def q(vals, p):
     f = int(k)
     return vals[f] + (vals[min(f + 1, len(vals) - 1)] - vals[f]) * (k - f)
 
-def matches(r, area):
-    rule = area["rule"]
-    if r["state"] != area["state"]:
-        return False
+def rule_ok(r, rule):
     if "mukim" in rule and r["mukim"] not in rule["mukim"]:
         return False
     if "district" in rule and r["district"] not in rule["district"]:
@@ -365,13 +371,24 @@ def matches(r, area):
         text = (r["scheme"] + " | " + r["road"]).upper()
         if not any(k in text for k in rule["any"]):
             return False
+    if "or" in rule and not any(rule_ok(r, sub) for sub in rule["or"]):
+        return False
     return True
 
-def foreign_min(r_state, district, rules):
+def matches(r, area):
+    return r["state"] == area["state"] and rule_ok(r, area["rule"])
+
+def foreign_eligible(r, rules):
+    """True if a transfer is at or above the foreign-buyer minimum for its state/district and kind of title.
+    Each rule gives strata_min_rm and landed_min_rm (None = landed on individual title not permitted).
+    Low/medium-cost housing is never open to foreign buyers."""
+    if r["grp"] == "lowcost":
+        return False
     for ru in rules:
-        if ru["state"] == r_state and (r_state == "Kuala Lumpur" or district in ru.get("districts", [])):
-            return ru["min_price_rm"]
-    return None
+        if ru["state"] == r["state"] and (not ru.get("districts") or r["district"] in ru["districts"]):
+            m = ru["strata_min_rm"] if r["grp"] in STRATA_GROUPS else ru["landed_min_rm"]
+            return m is not None and r["price"] >= m
+    return False
 
 def summarise(rs, lo12, hi12, lo_prev, hi_prev, min_n=30):
     prices = [r["price"] for r in rs]
@@ -410,10 +427,8 @@ def build_areas(rows, curated, rules):
             if len(sub) >= 10:
                 item["types"][g] = summarise(sub, lo12, latest, lo_prev, hi_prev, min_n)
         item["freehold_pct"] = round(100 * sum(r["tenure"] == "Freehold" for r in rs) / len(rs))
-        # foreign-buyer price band (strata-only rule in Selangor)
-        fm = [foreign_min(r["state"], r["district"], rules) for r in rs]
-        elig = [r for r, m in zip(rs, fm) if m and r["price"] >= m and r["grp"] != "lowcost"
-                and (r["state"] == "Kuala Lumpur" or r["grp"] in STRATA_GROUPS)]
+        # foreign-buyer price band (strata-only in Selangor; island/mainland and strata/landed split in Penang)
+        elig = [r for r in rs if foreign_eligible(r, rules)]
         item["foreign_band_n"] = len(elig)
         item["foreign_band_pct"] = round(100 * len(elig) / len(rs), 1)
         sc = {}
@@ -427,7 +442,7 @@ def build_areas(rows, curated, rules):
         item["mukims"] = sorted(mk, key=lambda k: -mk[k])[:4]
         areas.append(item)
     state_tx = {}
-    for st_ in ("Kuala Lumpur", "Selangor"):
+    for st_ in STATES:
         rs = [r for r in win if r["state"] == st_]
         state_tx[st_] = summarise(rs, lo12, latest, lo_prev, hi_prev)
         state_tx[st_]["by_type"] = {g: summarise([r for r in rs if r["grp"] == g], lo12, latest, lo_prev, hi_prev) for g in GROUP_LABEL if g != "all"}
@@ -464,7 +479,7 @@ def dosm_income(offline):
     d = json.load(open(path))
     out = {}
     for x in d:
-        s = {"W.P. Kuala Lumpur": "Kuala Lumpur", "Selangor": "Selangor"}.get(x["state"])
+        s = {"W.P. Kuala Lumpur": "Kuala Lumpur", "Selangor": "Selangor", "Pulau Pinang": "Penang"}.get(x["state"])
         if s and x.get("income_median"):
             if s not in out or x["date"] > out[s]["date"]:
                 out[s] = {"date": x["date"], "year": int(x["date"][:4]), "median_monthly": x["income_median"], "mean_monthly": x["income_mean"]}
@@ -580,13 +595,21 @@ def freshness_info(period, preliminary, generated_at):
         "lag": "about 2.5 months after the next quarter ends",
     }
 
+def first_rule_per_state(rules):
+    seen, out = set(), []
+    for r in rules:
+        if r["state"] not in seen:
+            seen.add(r["state"])
+            out.append(r)
+    return out
+
 def build_payload(napic, areas, skipped, state_tx, window, months, txmeta, bnm, income, rates, fb, curated):
     lp = napic["meta"]["latest_period"]
     prelim = set(napic["meta"]["prelim"])
     bs = napic["by_state"]
     states = {}
-    for s in ("Malaysia", "Kuala Lumpur", "Selangor"):
-        d = bs[s]
+    for s in ("Malaysia",) + STATES:
+        d = bs[NAPIC_STATE[s]]
         types = {}
         for t in ("all", "terraced", "highrise", "semid", "detached"):
             pr, ix = d["price"].get(t, {}), d["index"].get(t, {})
@@ -602,36 +625,45 @@ def build_payload(napic, areas, skipped, state_tx, window, months, txmeta, bnm, 
     periods = sorted(L["Malaysia"]["All House"])
     trend_index = {"periods": periods, "Malaysia": [L["Malaysia"]["All House"].get(p) for p in periods],
                    "Kuala Lumpur": [L["Kuala Lumpur"]["All House"].get(p) for p in periods],
-                   "Selangor": [L["Selangor"]["All House"].get(p) for p in periods]}
+                   "Selangor": [L["Selangor"]["All House"].get(p) for p in periods],
+                   "Penang": [L["Penang"]["All House"].get(p) for p in periods]}
     trend_type = {}
     for s, key_map in [("Kuala Lumpur", {"Terraced": "terraced", "High-Rise": "highrise", "Semi-Detached": "semid", "Detached": "detached"}),
-                       ("Selangor", {"Terrace": "terraced", "High-Rise": "highrise", "Semi-Detach": "semid", "Detach": "detached"})]:
+                       ("Selangor", {"Terrace": "terraced", "High-Rise": "highrise", "Semi-Detach": "semid", "Detach": "detached"}),
+                       ("Penang", {"Terrace": "terraced", "High-Rise": "highrise", "Semi-Detach": "semid", "Detach": "detached"})]:
         trend_type[s] = {g: [L[s][k].get(p) for p in periods] for k, g in key_map.items() if k in L[s]}
     pp = sorted(bs["Malaysia"]["price"]["all"])
-    trend_price = {"periods": pp, **{s: [round(bs[s]["price"]["all"][p]) if p in bs[s]["price"]["all"] else None for p in pp] for s in ("Malaysia", "Kuala Lumpur", "Selangor")}}
+    trend_price = {"periods": pp, **{s: [round(bs[NAPIC_STATE[s]]["price"]["all"][p]) if p in bs[NAPIC_STATE[s]]["price"]["all"] else None for p in pp] for s in ("Malaysia",) + STATES}}
     # NAPIC districts / regions
     region_ix = {"KL Central": ("KL terraced regions", "Kuala Lumpur Central"), "KL North": ("KL terraced regions", "Kuala Lumpur North"),
                  "KL South": ("KL terraced regions", "Kuala Lumpur South")}
     districts = []
     for key, ser in napic["district_terraced_price"].items():
         st_, d = key.split("|")
-        if st_ not in ("Kuala Lumpur", "Selangor"):
+        if st_ == "Pulau Pinang":
+            st_ = "Penang"
+            pen = {"Pulau Pinang(Island)": ("Penang Island", "Pulau Pinang (Island)"), "Seberang Perai": ("Seberang Perai", "Seberang Perai")}[d]
+            d, ixser = pen[0], L["Penang terraced regions"].get(pen[1])
+        elif st_ not in ("Kuala Lumpur", "Selangor"):
             continue
-        ixser = L["KL terraced regions"].get(region_ix[d][1]) if d in region_ix else L["Selangor terraced districts"].get(d)
+        else:
+            ixser = L["KL terraced regions"].get(region_ix[d][1]) if d in region_ix else L["Selangor terraced districts"].get(d)
         districts.append({"state": st_, "name": d, "type": "terraced", "price": round(ser[lp]) if lp in ser else None,
                           "index_yoy": yoy(ixser or {}, lp), "price_yoy": yoy(ser, lp)})
     hr = bs  # high-rise regions are rows of TABLE X
     hr_rows = [("Kuala Lumpur", "KL Central", "KL high-rise regions", "Kuala Lumpur Central"), ("Kuala Lumpur", "KL North", "KL high-rise regions", "Kuala Lumpur North"),
                ("Kuala Lumpur", "KL South", "KL high-rise regions", "Kuala Lumpur South"), ("Selangor", "Petaling", "Selangor high-rise districts", "Petaling"),
-               ("Selangor", "Hulu Langat", "Selangor high-rise districts", "Hulu Langat")]
+               ("Selangor", "Hulu Langat", "Selangor high-rise districts", "Hulu Langat"),
+               ("Penang", "Pulau Pinang (Island)", "Penang high-rise regions", "Pulau Pinang (Island)"), ("Penang", "Seberang Perai", "Penang high-rise regions", "Seberang Perai")]
     for st_, d, lt, col in hr_rows:
         ser = hr.get(d, {}).get("price", {}).get("highrise", {})
+        d = "Penang Island" if d == "Pulau Pinang (Island)" else d
         districts.append({"state": st_, "name": d, "type": "highrise", "price": round(ser[lp]) if lp in ser else None,
                           "index_yoy": yoy(L[lt].get(col, {}), lp), "price_yoy": yoy(ser, lp)})
     sources = [
         {"name": "NAPIC (JPPH) Malaysian House Price Index – " + napic["meta"]["publication"], "url": napic["meta"]["file_url"], "page": NAPIC_LIST,
-         "as_of": period_label(lp) + (" (preliminary)" if lp in prelim else ""), "used_for": "State averages and index by type, district terraced averages, KL/Selangor high-rise regions, trend charts"},
-        {"name": "NAPIC Open Sales Data – residential transfers, WP Kuala Lumpur & Selangor (Tableau Public export)", "url": OPEN_SALES_PAGE, "page": OPEN_SALES_PAGE,
+         "as_of": period_label(lp) + (" (preliminary)" if lp in prelim else ""), "used_for": "State averages and index by type, district terraced averages, KL/Selangor/Penang high-rise regions, trend charts"},
+        {"name": "NAPIC Open Sales Data – residential transfers, WP Kuala Lumpur, Selangor & Pulau Pinang (Tableau Public export)", "url": OPEN_SALES_PAGE, "page": OPEN_SALES_PAGE,
          "as_of": f"transactions {window['start']} to {window['end']}; workbook published {txmeta.get('tableau_last_publish', 'n/a')}", "used_for": "Area medians, price psf, counts, YoY of medians, schemes, foreign-buyer price band"},
         {"name": "Bank Negara Malaysia – Residential real estate prices (NSDP FSI07)", "url": BNM_FSI07, "page": BNM_FSI07_PAGE,
          "as_of": max(bnm["index"]).replace("-", " "), "used_for": "Cross-check of the national MHPI"},
@@ -639,7 +671,9 @@ def build_payload(napic, areas, skipped, state_tx, window, months, txmeta, bnm, 
          "as_of": str(income["by_state"].get("Selangor", {}).get("year", "")), "used_for": "Price-to-income ratio"},
         {"name": "Bank Negara Malaysia Open API – SGD exchange rate & OPR", "url": BNM_FX, "page": BNM_API_PAGE,
          "as_of": f"FX {rates.get('sgd', {}).get('date', 'n/a')} 11:30 session; OPR set {rates.get('opr', {}).get('date', 'n/a')}", "used_for": "Default SGD conversion rate; context for the mortgage-rate assumption"},
-    ] + [{"name": r["source"], "url": r["url"], "page": r["url"], "as_of": r["as_of"], "used_for": f"Foreign-buyer minimum – {r['state']} {r['zone']}"} for r in fb["rules"][:2]] + [
+    ] + [{"name": r["source"], "url": r["url"], "page": r["url"], "as_of": r["as_of"], "used_for": f"Foreign-buyer minimum – {r['state']} {r['zone']}"} for r in first_rule_per_state(fb["rules"])] + [
+        {"name": "Penang Bar Committee circular CPC 2/25 (14 Mar 2025) – confirms the PTG Penang control prices from 1 Jan 2025", "url": r["secondary_url"], "page": r["secondary_url"],
+         "as_of": "2025-03-14", "used_for": "Cross-check of the Penang foreign-buyer minimums"} for r in fb["rules"] if r.get("secondary_url")][:1] + [
         {"name": "OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL)", "url": "https://nominatim.openstreetmap.org/", "page": "https://www.openstreetmap.org/copyright",
          "as_of": "queried 3 Dec 2026", "used_for": "Approximate pin coordinates (data/curated_areas.json)"}]
     generated_at = dt.datetime.now(dt.timezone(dt.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M")
@@ -676,7 +710,7 @@ def main():
     log("1/5 NAPIC MHPI tables…")
     napic = napic_mhpi(a.offline)
     log("    latest period", napic["meta"]["latest_period"], "|", napic["meta"]["publication"])
-    log("2/5 NAPIC open transactions (KL + Selangor)…")
+    log("2/5 NAPIC open transactions (KL, Selangor, Penang)…")
     rows, txmeta = napic_transactions(a.offline)
     log(f"    {len(rows):,} residential rows")
     areas, skipped, state_tx, window, months = build_areas(rows, curated, fb["rules"])

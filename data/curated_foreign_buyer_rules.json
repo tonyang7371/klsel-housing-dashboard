@@ -1,5 +1,5 @@
 {
- "_about": "Manually curated foreign-buyer minimum purchase prices (residential). Verify with a lawyer / state land office before relying on them.",
+ "_about": "Manually curated foreign-buyer minimum purchase prices (residential). Verify with a lawyer / state land office before relying on them. Each rule has strata_min_rm and landed_min_rm (null = landed on an individual title is not permitted). The federal guideline separately says foreign interests may not acquire property below RM1,000,000 per unit; states may set their own floor (Penang's mainland strata floor is lower), so confirm which applies with a lawyer.",
  "checked": "2026-12-03",
  "rules": [
   {
@@ -10,7 +10,9 @@
    "notes": "Federal floor: foreign interests may not acquire property below RM1,000,000 per unit, or low/medium-low cost units, Malay Reserve land, or Bumiputera-allocated units. State Authority consent still required.",
    "source": "Kementerian Ekonomi, Garis Panduan Perolehan Hartanah (in force 13 Jul 2022), paras 2.3 and 10.1",
    "url": "https://ekonomi.gov.my/sites/default/files/2025-01/GPPH%2013%20Julai%202022.pdf",
-   "as_of": "2022-07-13"
+   "as_of": "2022-07-13",
+   "strata_min_rm": 1000000,
+   "landed_min_rm": 1000000
   },
   {
    "state": "Selangor",
@@ -27,7 +29,9 @@
    "notes": "PTG Selangor circular 1/2014, para 3.2.1(i). Approval by the Selangor Land & Mines Director.",
    "source": "Pekeliling Pengarah Tanah dan Galian Selangor Bil. 1 Tahun 2014 (in force 1 Sep 2014), still listed on the PTG Selangor page (updated 2 Apr 2026)",
    "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
-   "as_of": "2014-09-01"
+   "as_of": "2014-09-01",
+   "strata_min_rm": 2000000,
+   "landed_min_rm": null
   },
   {
    "state": "Selangor",
@@ -41,7 +45,9 @@
    "notes": "Same circular.",
    "source": "PTG Selangor circular 1/2014",
    "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
-   "as_of": "2014-09-01"
+   "as_of": "2014-09-01",
+   "strata_min_rm": 2000000,
+   "landed_min_rm": null
   },
   {
    "state": "Selangor",
@@ -55,7 +61,44 @@
    "notes": "Same circular.",
    "source": "PTG Selangor circular 1/2014",
    "url": "https://ptg.selangor.gov.my/index.php/pages/view/268",
-   "as_of": "2014-09-01"
+   "as_of": "2014-09-01",
+   "strata_min_rm": 1000000,
+   "landed_min_rm": null
+  },
+  {
+   "state": "Penang",
+   "zone": "Penang Island (Timur Laut, Barat Daya)",
+   "districts": [
+    "Timur Laut",
+    "Barat Daya"
+   ],
+   "min_price_rm": 1000000,
+   "strata_min_rm": 1000000,
+   "landed_min_rm": 3000000,
+   "types": "Strata RM1,000,000 (since 1 Jul 2012); landed or landed strata RM3,000,000 (since 1 Apr 2017; RM2,000,000 from 1 Jul 2012 to 31 Mar 2017)",
+   "notes": "Applies to foreign individuals (warganegara asing). Foreign companies pay RM1M for strata on both island and mainland. MM2H holders RM500,000 and permanent residents RM250,000 (MM2H: residential only, max 2 units). Low, medium-low and medium-cost housing may not be owned by foreigners. Applications go through a lawyer at the Penang Land & Mines Office. The floor does not apply to inheritance orders, court orders and gifts of love and affection (para 2.3). Landed vs strata depends on the title to be issued.",
+   "source": "PTG Pulau Pinang (Penang Land & Mines Office), Garis Panduan Permohonan Perolehan dan Pajakan Hartanah oleh Bukan Warganegara atau Syarikat Asing bagi Negeri Pulau Pinang, section 2.2 (updated 1 Aug 2024); confirmed as the control prices from 1 Jan 2025 by Penang Bar Committee circular CPC 2/25 (14 Mar 2025)",
+   "url": "https://ptg.penang.gov.my/images/artikel/Pembangunan_Tanah/PerolehanTanahOlehWarganegaraAsing.pdf",
+   "as_of": "2024-08-01 (guideline); in force from 2025-01-01 per Penang Bar CPC 2/25",
+   "secondary_url": "https://penangbar.org/wp-content/uploads/2025/06/CPC-2025-2.pdf"
+  },
+  {
+   "state": "Penang",
+   "zone": "Seberang Perai (Utara, Tengah, Selatan)",
+   "districts": [
+    "Seberang Perai Utara",
+    "Seberang Perai Tengah",
+    "Seberang Perai Selatan"
+   ],
+   "min_price_rm": 500000,
+   "strata_min_rm": 500000,
+   "landed_min_rm": 1000000,
+   "types": "Strata RM500,000 for foreign individuals (since 28 Apr 2017); landed or landed strata RM1,000,000 (since 1 Jul 2012)",
+   "notes": "Applies to foreign individuals (warganegara asing). Foreign companies pay RM1M for strata on both island and mainland. MM2H holders RM500,000 and permanent residents RM250,000 (MM2H: residential only, max 2 units). Low, medium-low and medium-cost housing may not be owned by foreigners. Applications go through a lawyer at the Penang Land & Mines Office. The floor does not apply to inheritance orders, court orders and gifts of love and affection (para 2.3). Landed vs strata depends on the title to be issued.",
+   "source": "PTG Pulau Pinang (Penang Land & Mines Office), Garis Panduan Permohonan Perolehan dan Pajakan Hartanah oleh Bukan Warganegara atau Syarikat Asing bagi Negeri Pulau Pinang, section 2.2 (updated 1 Aug 2024); confirmed as the control prices from 1 Jan 2025 by Penang Bar Committee circular CPC 2/25 (14 Mar 2025)",
+   "url": "https://ptg.penang.gov.my/images/artikel/Pembangunan_Tanah/PerolehanTanahOlehWarganegaraAsing.pdf",
+   "as_of": "2024-08-01 (guideline); in force from 2025-01-01 per Penang Bar CPC 2/25",
+   "secondary_url": "https://penangbar.org/wp-content/uploads/2025/06/CPC-2025-2.pdf"
   }
  ]
 }

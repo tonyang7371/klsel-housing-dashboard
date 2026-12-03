@@ -1,0 +1,419 @@
+{
+ "George Town": {
+  "q": "George Town, Penang",
+  "res": [
+   {
+    "display_name": "George Town, Pulau Pinang, Malaysia",
+    "lat": "5.4141619",
+    "lon": "100.3287352",
+    "type": "administrative",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Jelutong": {
+  "q": "Jelutong, Penang",
+  "res": [
+   {
+    "display_name": "Jelutong, Timur Laut, George Town, Pulau Pinang, 11600, Malaysia",
+    "lat": "5.3873462",
+    "lon": "100.3145585",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Tanjung Tokong": {
+  "q": "Tanjung Tokong, Penang",
+  "res": [
+   {
+    "display_name": "Tanjong Tokong, Timur Laut, George Town, Pulau Pinang, 10470, Malaysia",
+    "lat": "5.4509926",
+    "lon": "100.3056236",
+    "type": "administrative",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Tanjung Bungah": {
+  "q": "Tanjung Bungah, Penang",
+  "res": [
+   {
+    "display_name": "Tanjong Bungah, Timur Laut, George Town, Pulau Pinang, 11200, Malaysia",
+    "lat": "5.4647757",
+    "lon": "100.2844630",
+    "type": "administrative",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Batu Ferringhi": {
+  "q": "Batu Ferringhi, Penang",
+  "res": [
+   {
+    "display_name": "Batu Feringgi, Timur Laut, George Town, Pulau Pinang, 11100, Malaysia",
+    "lat": "5.4708863",
+    "lon": "100.2485887",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Air Itam": {
+  "q": "Air Itam, Penang",
+  "res": [
+   {
+    "display_name": "Ayer Itam, George Town, Pulau Pinang, 11060, Malaysia",
+    "lat": "5.4018648",
+    "lon": "100.2778327",
+    "type": "city",
+    "addresstype": "city"
+   }
+  ]
+ },
+ "Bayan Lepas": {
+  "q": "Bayan Lepas, Penang",
+  "res": [
+   {
+    "display_name": "Bayan Lepas, Barat Daya, George Town, Pulau Pinang, Malaysia",
+    "lat": "5.2948137",
+    "lon": "100.2595968",
+    "type": "administrative",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Teluk Kumbar": {
+  "q": "Teluk Kumbar, Penang",
+  "res": [
+   {
+    "display_name": "Teluk Kumbar, Barat Daya, George Town, Pulau Pinang, Malaysia",
+    "lat": "5.2907253",
+    "lon": "100.2485500",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Teluk Kumbar, Bukit Gemuruh, Barat Daya, George Town, Pulau Pinang, 11920, Malaysia",
+    "lat": "5.2905804",
+    "lon": "100.2324332",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Bukit Relau": {
+  "q": "Relau, Bayan Lepas, Penang",
+  "res": [
+   {
+    "display_name": "Medan Kampung Relau, Bayan Point, Bayan Lepas, Barat Daya, George Town, Pulau Pinang, 11950, Malaysia",
+    "lat": "5.3334483",
+    "lon": "100.2935373",
+    "type": "residential",
+    "addresstype": "residential"
+   },
+   {
+    "display_name": "Jalan Kampung Relau, Bayan Lepas, Barat Daya, George Town, Pulau Pinang, 11950, Malaysia",
+    "lat": "5.3326039",
+    "lon": "100.2920367",
+    "type": "tertiary",
+    "addresstype": "tertiary"
+   },
+   {
+    "display_name": "Medan Kampung Relau 2, Bayan Point, Bayan Lepas, Barat Daya, George Town, Pulau Pinang, 11950, Malaysia",
+    "lat": "5.3326768",
+    "lon": "100.2940947",
+    "type": "residential",
+    "addresstype": "residential"
+   }
+  ]
+ },
+ "Gelugor": {
+  "q": "Gelugor, Penang",
+  "res": [
+   {
+    "display_name": "Gelugor, Timur Laut, George Town, Pulau Pinang, 11700, Malaysia",
+    "lat": "5.3683584",
+    "lon": "100.3099939",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Batu Maung": {
+  "q": "Batu Maung, Penang",
+  "res": [
+   {
+    "display_name": "Batu Maung, Barat Daya, George Town, Pulau Pinang, 11960, Malaysia",
+    "lat": "5.2859949",
+    "lon": "100.2812662",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Batu Maung, Lebuhraya Tun Doktor Lim Chong Eu, Bayan Lepas, Barat Daya, George Town, Pulau Pinang, 11960, Malaysia",
+    "lat": "5.2898910",
+    "lon": "100.2894862",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   },
+   {
+    "display_name": "Batu Maung, Bayan Lepas, Barat Daya, George Town, Pulau Pinang, 11960, Malaysia",
+    "lat": "5.2945756",
+    "lon": "100.2930530",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "Balik Pulau": {
+  "q": "Balik Pulau, Penang",
+  "res": [
+   {
+    "display_name": "Balik Pulau, Pondok Upih, Barat Daya, George Town, Pulau Pinang, Malaysia",
+    "lat": "5.3510836",
+    "lon": "100.2353334",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Balik Pulau, George Town, Pulau Pinang, 11000, Malaysia",
+    "lat": "5.3506953",
+    "lon": "100.2348979",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Butterworth": {
+  "q": "Butterworth, Penang",
+  "res": [
+   {
+    "display_name": "Bandar Butterworth, Seberang Perai Utara, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.4082015",
+    "lon": "100.3697208",
+    "type": "administrative",
+    "addresstype": "city"
+   },
+   {
+    "display_name": "Butterworth, Butterworth - Penang Sentral Pedestrian Bridge, Bagan Dalam, Bandar Butterworth, Seberang Perai Utara, Seberang Perai, Pulau Pinang, 12100, Malaysia",
+    "lat": "5.3933618",
+    "lon": "100.3665720",
+    "type": "station",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Bukit Mertajam": {
+  "q": "Bukit Mertajam, Penang",
+  "res": [
+   {
+    "display_name": "Bukit Mertajam, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.3642519",
+    "lon": "100.4609867",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Bukit Mertajam, Jalan Permatang Rawa, Bukit Mertajam, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, 14000, Malaysia",
+    "lat": "5.3663315",
+    "lon": "100.4476634",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Bukit Mertajam, Perkampungan Berapit, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, 14000, Malaysia",
+    "lat": "5.3672237",
+    "lon": "100.4843711",
+    "type": "peak",
+    "addresstype": "peak"
+   }
+  ]
+ },
+ "Perai": {
+  "q": "Perai, Penang",
+  "res": [
+   {
+    "display_name": "Perai, Permatang Pauh, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, 12100, Malaysia",
+    "lat": "5.3870844",
+    "lon": "100.3821843",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Simpang Ampat": {
+  "q": "Simpang Ampat, Penang",
+  "res": [
+   {
+    "display_name": "Simpang Ampat, Solok Nuri 3, Taman Seri Tasek, Bukit Tambun, Simpang Ampat, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14100, Malaysia",
+    "lat": "5.2859300",
+    "lon": "100.4808341",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Simpang Ampat, Solok Nuri 3, Taman Seri Tasek, Bukit Tambun, Simpang Ampat, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14100, Malaysia",
+    "lat": "5.2859945",
+    "lon": "100.4807981",
+    "type": "stop",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Simpang Ampat, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14100, Malaysia",
+    "lat": "5.2817072",
+    "lon": "100.4765976",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Seberang Jaya": {
+  "q": "Seberang Jaya, Penang",
+  "res": [
+   {
+    "display_name": "Seberang Jaya, Permatang Pauh, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, 13700, Malaysia",
+    "lat": "5.3949534",
+    "lon": "100.4024633",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Bertam": {
+  "q": "Bertam, Kepala Batas, Penang",
+  "res": [
+   {
+    "display_name": "Bertam, Kepala Batas, Seberang Perai Utara, Seberang Perai, Pulau Pinang, 13200, Malaysia",
+    "lat": "5.5169090",
+    "lon": "100.4425398",
+    "type": "suburb",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Bertam, Lebuhraya Utara\u2013Selatan, Bertam, Kepala Batas, Seberang Perai Utara, Seberang Perai, Pulau Pinang, 13200, Malaysia",
+    "lat": "5.5232063",
+    "lon": "100.4380376",
+    "type": "motorway_junction",
+    "addresstype": "highway"
+   }
+  ]
+ },
+ "Juru": {
+  "q": "Juru, Penang",
+  "res": [
+   {
+    "display_name": "Juru, Bukit Mertajam, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.3469764",
+    "lon": "100.4355360",
+    "type": "administrative",
+    "addresstype": "suburb"
+   },
+   {
+    "display_name": "Juru, Seberang Perai Tengah, Seberang Perai, Pulau Pinang, 13600, Malaysia",
+    "lat": "5.3430858",
+    "lon": "100.4362797",
+    "type": "suburb",
+    "addresstype": "suburb"
+   }
+  ]
+ },
+ "Batu Kawan": {
+  "q": "Batu Kawan, Penang",
+  "res": [
+   {
+    "display_name": "Batu Kawan, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14110, Malaysia",
+    "lat": "5.2625962",
+    "lon": "100.4304555",
+    "type": "town",
+    "addresstype": "town"
+   }
+  ]
+ },
+ "Nibong Tebal": {
+  "q": "Nibong Tebal, Penang",
+  "res": [
+   {
+    "display_name": "Nibong Tebal, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14300, Malaysia",
+    "lat": "5.1700963",
+    "lon": "100.4785191",
+    "type": "suburb",
+    "addresstype": "town"
+   },
+   {
+    "display_name": "Nibong Tebal, Kampung Stesyen, Kampung Pengkalan, Nibong Tebal, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14300, Malaysia",
+    "lat": "5.1694441",
+    "lon": "100.4797633",
+    "type": "station",
+    "addresstype": "railway"
+   },
+   {
+    "display_name": "Nibong Tebal, Kampung Stesyen, Kampung Pengkalan, Nibong Tebal, Seberang Perai Selatan, Seberang Perai, Pulau Pinang, 14300, Malaysia",
+    "lat": "5.1694637",
+    "lon": "100.4796891",
+    "type": "stop",
+    "addresstype": "railway"
+   }
+  ]
+ },
+ "Timur Laut": {
+  "q": "Timur Laut, Penang, Malaysia",
+  "res": [
+   {
+    "display_name": "Timur Laut, George Town, Pulau Pinang, Malaysia",
+    "lat": "5.4103136",
+    "lon": "100.2870311",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Barat Daya": {
+  "q": "Barat Daya, Penang, Malaysia",
+  "res": [
+   {
+    "display_name": "Barat Daya, George Town, Pulau Pinang, Malaysia",
+    "lat": "5.3356587",
+    "lon": "100.2389496",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Seberang Perai Utara": {
+  "q": "Seberang Perai Utara, Penang, Malaysia",
+  "res": [
+   {
+    "display_name": "Seberang Perai Utara, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.4992806",
+    "lon": "100.4467987",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Seberang Perai Tengah": {
+  "q": "Seberang Perai Tengah, Penang, Malaysia",
+  "res": [
+   {
+    "display_name": "Seberang Perai Tengah, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.3610703",
+    "lon": "100.4573584",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ },
+ "Seberang Perai Selatan": {
+  "q": "Seberang Perai Selatan, Penang, Malaysia",
+  "res": [
+   {
+    "display_name": "Seberang Perai Selatan, Seberang Perai, Pulau Pinang, Malaysia",
+    "lat": "5.2169636",
+    "lon": "100.4804658",
+    "type": "administrative",
+    "addresstype": "district"
+   }
+  ]
+ }
+}

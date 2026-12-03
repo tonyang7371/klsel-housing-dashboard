@@ -1,7 +1,7 @@
 {
  "_about": "Manually curated area definitions for the KL & Selangor housing dashboard. These are NOT price data: they only say which NAPIC open-transaction rows belong to which area and where to put the pin. Prices, counts and psf are computed by housing_pipeline.py from the NAPIC file.",
- "curated_by": "Grok Bot for Tony, 3 Dec 2026",
- "rule_semantics": "A row matches when every given key matches: 'mukim' = Mukim column in list; 'district' = District column in list; 'any' = scheme name or road name (upper-cased) contains any keyword. State is always applied.",
+ "curated_by": "Grok Bot for Tony, 3 Dec 2026 (Penang areas added same day)",
+ "rule_semantics": "A row matches when every given key matches: 'mukim' = Mukim column in list (numbered mukims appear as 'Mukim 12'); 'district' = District column in list; 'any' = scheme name or road name (upper-cased) contains any keyword; 'or' = at least one of the listed sub-rules matches. State is always applied.",
  "min_transactions": 30,
  "areas": [
   {
@@ -790,6 +790,507 @@
    "lat": 3.15595,
    "lon": 101.71457,
    "coord_source": "Kuala Lumpur City Centre; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "pen-timur-laut-district",
+   "name": "Timur Laut district",
+   "level": "official",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ]
+   },
+   "lat": 5.41031,
+   "lon": 100.28703,
+   "coord_source": "Timur Laut; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Penang Island north-east: George Town, Jelutong, Air Itam, Tanjung Tokong, Batu Ferringhi"
+  },
+  {
+   "id": "pen-barat-daya-district",
+   "name": "Barat Daya district",
+   "level": "official",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ]
+   },
+   "lat": 5.33566,
+   "lon": 100.23895,
+   "coord_source": "Barat Daya; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Penang Island south-west: Bayan Lepas, Teluk Kumbar, Balik Pulau"
+  },
+  {
+   "id": "pen-seberang-perai-utara-district",
+   "name": "Seberang Perai Utara district",
+   "level": "official",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Utara"
+    ]
+   },
+   "lat": 5.49928,
+   "lon": 100.4468,
+   "coord_source": "Seberang Perai Utara; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mainland north: Butterworth, Kepala Batas, Bertam"
+  },
+  {
+   "id": "pen-seberang-perai-tengah-district",
+   "name": "Seberang Perai Tengah district",
+   "level": "official",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Tengah"
+    ]
+   },
+   "lat": 5.36107,
+   "lon": 100.45736,
+   "coord_source": "Seberang Perai Tengah; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mainland centre: Perai, Seberang Jaya, Bukit Mertajam, Juru"
+  },
+  {
+   "id": "pen-seberang-perai-selatan-district",
+   "name": "Seberang Perai Selatan district",
+   "level": "official",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Selatan"
+    ]
+   },
+   "lat": 5.21696,
+   "lon": 100.48047,
+   "coord_source": "Seberang Perai Selatan; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mainland south: Simpang Ampat, Batu Kawan, Nibong Tebal"
+  },
+  {
+   "id": "nb-pen-george-town",
+   "name": "George Town",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "mukim": [
+     "Georgetown",
+     "Bandar Georgetown"
+    ]
+   },
+   "lat": 5.41416,
+   "lon": 100.32874,
+   "coord_source": "George Town; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim Georgetown and Bandar Georgetown (Tanjung Pinang excluded)"
+  },
+  {
+   "id": "nb-pen-jelutong",
+   "name": "Jelutong",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "mukim": [
+     "Jelutong"
+    ]
+   },
+   "lat": 5.38735,
+   "lon": 100.31456,
+   "coord_source": "Jelutong; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-tanjung-tokong",
+   "name": "Tanjung Tokong",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "mukim": [
+     "Tanjung Tokong"
+    ]
+   },
+   "lat": 5.45099,
+   "lon": 100.30562,
+   "coord_source": "Tanjong Tokong; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-tanjung-bungah",
+   "name": "Tanjung Bungah",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "mukim": [
+     "Tanjung Bungah"
+    ]
+   },
+   "lat": 5.46478,
+   "lon": 100.28446,
+   "coord_source": "Tanjong Bungah; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-batu-ferringhi",
+   "name": "Batu Ferringhi",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "mukim": [
+     "Batu Feringgi"
+    ]
+   },
+   "lat": 5.47089,
+   "lon": 100.24859,
+   "coord_source": "Batu Feringgi; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim Batu Feringgi"
+  },
+  {
+   "id": "nb-pen-air-itam",
+   "name": "Air Itam",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "or": [
+     {
+      "mukim": [
+       "Ayer Itam"
+      ]
+     },
+     {
+      "any": [
+       "AIR ITAM",
+       "AYER ITAM"
+      ]
+     }
+    ]
+   },
+   "lat": 5.40186,
+   "lon": 100.27783,
+   "coord_source": "Ayer Itam; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim Ayer Itam plus schemes named Air/Ayer Itam (incl. Bandar Baru Air Itam)"
+  },
+  {
+   "id": "nb-pen-gelugor",
+   "name": "Gelugor",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Timur Laut"
+    ],
+    "or": [
+     {
+      "mukim": [
+       "Gelugor"
+      ]
+     },
+     {
+      "any": [
+       "GELUGOR"
+      ]
+     }
+    ]
+   },
+   "lat": 5.36836,
+   "lon": 100.30999,
+   "coord_source": "Gelugor; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-bayan-lepas",
+   "name": "Bayan Lepas",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ],
+    "mukim": [
+     "Mukim 12"
+    ]
+   },
+   "lat": 5.29481,
+   "lon": 100.2596,
+   "coord_source": "Bayan Lepas; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim 12 (Bayan Lepas)"
+  },
+  {
+   "id": "nb-pen-bukit-relau",
+   "name": "Bukit Relau",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ],
+    "mukim": [
+     "Mukim 10"
+    ]
+   },
+   "lat": 5.33345,
+   "lon": 100.29354,
+   "coord_source": "Medan Kampung Relau; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim 10 (Bukit Relau)"
+  },
+  {
+   "id": "nb-pen-teluk-kumbar",
+   "name": "Teluk Kumbar",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ],
+    "mukim": [
+     "Mukim 11"
+    ]
+   },
+   "lat": 5.29073,
+   "lon": 100.24855,
+   "coord_source": "Teluk Kumbar; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim 11 (Teluk Kumbar)"
+  },
+  {
+   "id": "nb-pen-batu-maung",
+   "name": "Batu Maung",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ],
+    "any": [
+     "BATU MAUNG"
+    ]
+   },
+   "lat": 5.28599,
+   "lon": 100.28127,
+   "coord_source": "Batu Maung; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-balik-pulau",
+   "name": "Balik Pulau",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Barat Daya"
+    ],
+    "any": [
+     "BALIK PULAU"
+    ]
+   },
+   "lat": 5.35108,
+   "lon": 100.23533,
+   "coord_source": "Balik Pulau; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-butterworth",
+   "name": "Butterworth",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Utara"
+    ],
+    "mukim": [
+     "Butterworth",
+     "Bandar Butterworth"
+    ]
+   },
+   "lat": 5.4082,
+   "lon": 100.36972,
+   "coord_source": "Bandar Butterworth; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-bertam-(kepala-batas)",
+   "name": "Bertam (Kepala Batas)",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Utara"
+    ],
+    "any": [
+     "BERTAM"
+    ]
+   },
+   "lat": 5.51691,
+   "lon": 100.44254,
+   "coord_source": "Bertam; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Bertam Perdana, Putra Bertam and other Bertam schemes"
+  },
+  {
+   "id": "nb-pen-perai",
+   "name": "Perai",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Tengah"
+    ],
+    "mukim": [
+     "Perai",
+     "Bandar Prai"
+    ]
+   },
+   "lat": 5.38708,
+   "lon": 100.38218,
+   "coord_source": "Perai; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-seberang-jaya",
+   "name": "Seberang Jaya",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Tengah"
+    ],
+    "any": [
+     "SEBERANG JAYA"
+    ]
+   },
+   "lat": 5.39495,
+   "lon": 100.40246,
+   "coord_source": "Seberang Jaya; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-bukit-mertajam",
+   "name": "Bukit Mertajam",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Tengah"
+    ],
+    "mukim": [
+     "Bandar Bukit Mertajam",
+     "Mukit Mertajam"
+    ]
+   },
+   "lat": 5.36425,
+   "lon": 100.46099,
+   "coord_source": "Bukit Mertajam; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Mukim Bandar Bukit Mertajam"
+  },
+  {
+   "id": "nb-pen-juru",
+   "name": "Juru",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Tengah"
+    ],
+    "any": [
+     "JURU"
+    ]
+   },
+   "lat": 5.34698,
+   "lon": 100.43554,
+   "coord_source": "Juru; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-simpang-ampat",
+   "name": "Simpang Ampat",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Selatan"
+    ],
+    "any": [
+     "SIMPANG AMPAT",
+     "TASEK MUTIARA"
+    ]
+   },
+   "lat": 5.28593,
+   "lon": 100.48083,
+   "coord_source": "Simpang Ampat; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026",
+   "covers": "Schemes named Simpang Ampat or Bandar Tasek Mutiara"
+  },
+  {
+   "id": "nb-pen-batu-kawan",
+   "name": "Batu Kawan",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Selatan"
+    ],
+    "any": [
+     "BATU KAWAN"
+    ]
+   },
+   "lat": 5.2626,
+   "lon": 100.43046,
+   "coord_source": "Batu Kawan; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
+  },
+  {
+   "id": "nb-pen-nibong-tebal",
+   "name": "Nibong Tebal",
+   "level": "neighbourhood",
+   "state": "Penang",
+   "district": null,
+   "rule": {
+    "district": [
+     "Seberang Perai Selatan"
+    ],
+    "or": [
+     {
+      "mukim": [
+       "Bandar Nibong Tebal",
+       "Nibong Tebal"
+      ]
+     },
+     {
+      "any": [
+       "NIBONG TEBAL"
+      ]
+     }
+    ]
+   },
+   "lat": 5.1701,
+   "lon": 100.47852,
+   "coord_source": "Nibong Tebal; OpenStreetMap Nominatim (© OpenStreetMap contributors, ODbL), queried 3 Dec 2026"
   }
  ]
 }
